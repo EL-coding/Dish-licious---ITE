@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dish-licious — Modern Filipino Heritage</title>
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<style>
+  :root{
+      --red:#d32f2f;
+      --gold:#ffa000;
+      --brown:#5d4037;
+      --cream:#fff3e0;
+      --glass: rgba(255, 243, 224, 0.85);
+    }
+</style>
+
+<body>
+
+  <!-- Navbar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <i class="fa-solid fa-utensils fa-lg me-2" aria-hidden="true"></i>
+        <span>Dish-licious</span>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon text-light"><i class="fa-solid fa-bars" style="color:#fff;"></i></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav mx-auto nav-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#why">Why Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="d-flex ms-auto">
+          <a class="btn btn-cta d-flex align-items-center" href="#menu">
+            <i class="fa-solid fa-bag-shopping me-2"></i> Order Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero" role="banner">
+    <div class="container text-center text-md-start">
+      <div class="row">
+        <div class="col-12 col-md-8">
+          <h1 class="display-6">Taste the Heart of the Philippines, Without Breaking the Bank.</h1>
+          <p>Authentic, home-cooked Filipino dishes delivered to your doorstep. Your taste buds will thank you.</p>
+          <a href="#menu" class="btn btn-cta btn-lg" role="button" aria-label="Explore Our Menu">See Our Menu</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="mt-5">
+
+    <!-- About -->
+    <section id="about" class="container py-5">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6">
+          <h2 class="mb-3" style="color:var(--brown);">More Than Just a Meal, It's a Taste of Home.</h2>
+          <p class="lead">At Dish-licious, we take pride in time-honored Filipino recipes, cooked with love and served with warmth. From our simmering adobo to refreshing halo-halo, every dish is crafted to bring comfort, nostalgia, and flavor to your table.</p>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="row g-3 intro">
+            <div class="col-12 col-sm-4">
+              <div class="card text-center p-3 h-100">
+                <span class="fa-stack fa-2x mb-2">
+                  <i class="fa-solid fa-circle fa-stack-2x" style="color:var(--gold);"></i>
+                  <i class="fa-solid fa-book fa-stack-1x fa-inverse"></i>
+                </span>
+                <h6 class="mb-1">Authentic Recipes</h6>
+                <small class="text-muted">Unbeatable Prices</small>
+              </div>
+            </div>
+            <div class="col-12 col-sm-4">
+              <div class="card text-center p-3 h-100">
+                <span class="fa-stack fa-2x mb-2">
+                  <i class="fa-solid fa-circle fa-stack-2x" style="color:var(--red);"></i>
+                  <i class="fa-solid fa-heart fa-stack-1x fa-inverse"></i>
+                </span>
+                <h6 class="mb-1">Our Mission</h6>
+                <small class="text-muted">Serve joy on a plate</small>
+              </div>
+            </div>
+            <div class="col-12 col-sm-4">
+              <div class="card text-center p-3 h-100">
+                <span class="fa-stack fa-2x mb-2">
+                  <i class="fa-solid fa-circle fa-stack-2x" style="color:var(--brown);"></i>
+                  <i class="fa-solid fa-leaf fa-stack-1x fa-inverse"></i>
+                </span>
+                <h6 class="mb-1">Our Promise</h6>
+                <small class="text-muted">Fresh Ingredients, Cooked with Care</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="container py-5">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="mb-0" style="color:var(--brown);">Our Dish-licious Menu</h2>
+        <small class="text-muted">Featured favorites & crowd pleasers</small>
+      </div>
+
+      <div class="row g-3">
+        <!-- Code For Adobo -->
+        <div class="col-12 col-sm-6 col-md-4 menu-card">
+          <div class="card">
+            <img src="close-up-of-filipino-adobo-768x512.jpg" class="dish-img" alt="Adobo">
+            <div class="card-body">
+              <h5 class="card-title">Adobo <span class="float-end price">₱50</span></h5>
+              <!-- <p class="card-text">Slow-simmered chicken or pork in soy, vinegar, garlic and bay leaves — classic, savory and comforting.</p> -->
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-danger flex-grow-1 add-cart" data-dish="Adobo" data-price="150"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                <a href="#contact" class="btn btn-cta">Order Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Code For Chop Suey -->
+        <div class="col-12 col-sm-6 col-md-4 menu-card">
+          <div class="card">
+            <img src="Chop Suey.jpg" class="dish-img" alt="Chop Suey">
+            <div class="card-body">
+              <h5 class="card-title"> Chop Suey <span class="float-end price">₱40</span></h5>
+              <!-- <p class="card-text">A tangy tamarind-based soup with vegetables and your choice of protein — light and refreshing.</p> -->
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-danger flex-grow-1 add-cart" data-dish="Chop Suey" data-price="40"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                <a href="#contact" class="btn btn-cta">Order Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Code sa Ginisang Munggo -->
+        <div class="col-12 col-sm-6 col-md-4 menu-card">
+          <div class="card">
+            <img src="Ginisang Munggo.jpg" class="dish-img" alt="Ginisang Munggo">
+            <div class="card-body">
+              <h5 class="card-title">Ginisang Munggo <span class="float-end price">₱50</span></h5>
+              <!-- <p class="card-text">Crispy pork belly served with liver sauce — crunchy exterior, tender inside. Crowd favorite.</p> -->
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-danger flex-grow-1 add-cart" data-dish="Ginisang Munggo" data-price="50"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                <a href="#contact" class="btn btn-cta">Order Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Code sa Dinuguan -->
+        <div class="col-12 col-sm-6 col-md-4 menu-card">
+          <div class="card">
+            <img src="Dinuguan.jpg" class="dish-img" alt="Dinuguan">
+            <div class="card-body">
+              <h5 class="card-title">Dinuguan <span class="float-end price">₱60</span></h5>
+            <!--  <p class="card-text">Stir-fried rice noodles with veggies and savory seasonings — a celebration staple.</p> -->
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-danger flex-grow-1 add-cart" data-dish="Dinuguan" data-price="60"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                <a href="#contact" class="btn btn-cta">Order Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Code sa Tortang Dilis -->
+        <div class="col-12 col-sm-6 col-md-4 menu-card">
+          <div class="card">
+            <img src="Tortang Dilis.jpg" class="dish-img" alt="Tortang Dilis">
+            <div class="card-body">
+              <h5 class="card-title">Tortang Dilis <span class="float-end price">₱25</span></h5>
+              <!-- <p class="card-text">A heavenly mix of shaved ice, sweet beans, fruits, leche flan and ube — perfect for sharing.</p> -->
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-danger flex-grow-1 add-cart" data-dish="Tortang Dilis" data-price="25"><i class="fa-solid fa-cart-plus me-2"></i>Add to Cart</button>
+                <a href="#contact" class="btn btn-cta">Order Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Why Us -->
+    <section id="why" class="container py-5">
+      <div class="text-center mb-4">
+        <h2 style="color:var(--brown);">The Dish-licious Difference</h2>
+        <p class="text-muted">Affordable, authentic and friendly — a recipe we stand by.</p>
+      </div>
+      <div class="row g-3">
+        <div class="col-12 col-md-4">
+          <div class="feature p-4 h-100">
+            <i class="fa-solid fa-medal fa-3x" style="color: var(--gold);"></i>
+            <h5 class="mt-3">Affordable Excellence</h5>
+            <p class="text-muted">Top-quality ingredients without the premium price tag.</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="feature p-4 h-100">
+            <i class="fa-solid fa-bowl-food fa-3x" style="color: var(--red);"></i>
+            <h5 class="mt-3">Authentic Flavors</h5>
+            <p class="text-muted">Recipes passed down through generations.</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="feature p-4 h-100">
+            <i class="fa-solid fa-truck-fast fa-3x" style="color: var(--brown);"></i>
+            <h5 class="mt-3">Fast & Friendly Service</h5>
+            <p class="text-muted">Prompt delivery and cheerful support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="container py-5">
+      <div class="text-center mb-4">
+        <h2 style="color:var(--brown);">What Our Customers Say</h2>
+      </div>
+
+      <div id="testiCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-touch="true">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="testimonial mx-auto" style="max-width:720px;">
+              <div class="d-flex align-items-center mb-2">
+                <span class="badge-stars me-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span>
+                <strong>Kyle Densing, Batasan Hills</strong>
+              </div>
+              
+            <p class="mb-0">"The Chop Suey brought me back to my Lola's kitchen. Generous portions and incredible flavor. Will order again!"</p>
+            
+          </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testimonial mx-auto" style="max-width:720px;">
+              <div class="d-flex align-items-center mb-2">
+                <span class="badge-stars me-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                <strong>Edenniel Ortiz, Manila</strong>
+              </div>
+                            
+              
+              <p class="mb-0">"Fast delivery and the Tortang Dilis was perfectly crispy. Best I've had outside a celebration!"</p>
+            
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testimonial mx-auto" style="max-width:720px;">
+              <div class="d-flex align-items-center mb-2">
+                <span class="badge-stars me-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span>
+                <strong>Rey Gantang, Marikina</strong>
+              </div>
+              <p class="mb-0">"Love the Ginisang Munggo — tangy and comforting. Customer support answered quickly. Highly recommended."</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#testiCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testiCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container py-5">
+      <div class="row g-4 align-items-center">
+        <div class="col-12 col-md-6">
+          <h2 style="color:var(--brown);">Get in Touch & Grab a Bite!</h2>
+          <p class="text-muted">Questions, large orders, or catering? Drop us a message or connect on social media.</p>
+
+          <div class="contact">
+            <form id="contactForm" novalidate>
+              <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input required type="text" class="form-control" id="name" placeholder="Your name" minlength="2">
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input required type="email" class="form-control" id="email" placeholder="you@example.com">
+                <div class="invalid-feedback">Please enter a valid email.</div>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea required class="form-control" id="message" rows="4" placeholder="Tell us about your order or question"></textarea>
+                <div class="invalid-feedback">Please enter a message.</div>
+              </div>
+              <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-cta">Send Message</button>
+                <button type="reset" class="btn btn-outline-secondary">Reset</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="mt-3">
+            <h6 class="mb-1">Business Info</h6>
+            <p class="mb-0 text-muted">Seminary Road, Barangay Bahay Toro, Quezon City</p>
+            <p class="mb-0 text-muted">Contact No.: 09128843402</p>
+            <p class="mb-0 text-muted">Email: edisonlavado19@gmail.com</p>
+            <div class="mt-2">
+              <a class="me-2 text-decoration-none" href="https://www.facebook.com/share/1CiU17n8ax/" target="_blank" rel="noopener">
+                <i class="fa-brands fa-facebook fa-lg" style="color:#1877f2;"></i>
+              </a>
+              <!-- <a class="me-2 text-decoration-none" href="#" aria-label="Instagram">
+                <i class="fa-brands fa-instagram fa-lg" style="color:#c32aa3;"></i>
+              </a>
+              <a class="text-decoration-none" href="#" aria-label="Twitter">
+                <i class="fa-brands fa-x-twitter fa-lg" style="color:#1da1f2;"></i>
+              </a> -->
+            </div>
+          </div>
+        </div>
+<!--
+        <div class="col-12 col-md-6">
+          <div class="rounded" style="overflow:hidden;">
+            <img src="https://images.unsplash.com/photo-1542444459-db0b2b1a9e38?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=7b5b9a2f9a6f3c8ea1b1d8d3f0a5d2e6" class="img-fluid w-100" alt="Delicious Filipino platters">
+          </div>
+        </div>
+      </div> -->
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-4">
+    <div class="container d-md-flex justify-content-between align-items-center">
+      <div class="mb-3 mb-md-0">
+        <a class="navbar-brand text-white" href="#">Dish-licious</a>
+        <small class="d-block text-muted" style="color:#f6e9df;">© 2024 Dish-licious. All rights reserved. Serving up joy, one plate at a time.</small>
+      </div>
+      <div>
+        <a class="text-white me-3" href="#home">Home</a>
+        <a class="text-white me-3" href="#menu">Menu</a>
+        <a class="text-white me-3" href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast for cart/add actions -->
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index:1080;">
+    <div id="cartToast" class="toast align-items-center text-bg-light border-0" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">Added to cart.</div>
+        <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS (Bundle includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Smooth scroll offset for sticky navbar
+    (function(){
+      const navHeight = () => document.querySelector('#mainNav').offsetHeight || 70;
+      document.querySelectorAll('a[href^="#"]').forEach(a=>{
+        a.addEventListener('click', function(e){
+          const targetId = this.getAttribute('href');
+          if (targetId.startsWith('#') && document.querySelector(targetId)){
+            e.preventDefault();
+            const top = document.querySelector(targetId).getBoundingClientRect().top + window.scrollY - navHeight() - 8;
+            window.scrollTo({ top, behavior: 'smooth' });
+            const bsCollapse = bootstrap.Collapse.getInstance(document.getElementById('navContent'));
+            if (bsCollapse && window.innerWidth < 992) bsCollapse.hide();
+          }
+        });
+      });
+    })();
+
+    // Add to cart interactions (toast)
+    (function(){
+      const toastEl = document.getElementById('cartToast');
+      const toast = new bootstrap.Toast(toastEl);
+      document.querySelectorAll('.add-cart').forEach(btn=>{
+        btn.addEventListener('click', (e)=>{
+          const dish = btn.dataset.dish || 'Item';
+          const price = btn.dataset.price ? '₱' + btn.dataset.price : '';
+          toastEl.querySelector('.toast-body').textContent = `${dish} ${price} added to your cart.`;
+          toast.show();
+        });
+      });
+    })();
+
+    // Contact form validation (Bootstrap pattern)
+    (function(){
+      const form = document.getElementById('contactForm');
+      form.addEventListener('submit', function(e){
+        if (!form.checkValidity()){
+          e.preventDefault();
+          e.stopPropagation();
+        } else {
+          e.preventDefault();
+          const sender = document.getElementById('name').value || 'Friend';
+          const toastEl = document.createElement('div');
+          toastEl.className = 'position-fixed top-0 start-50 translate-middle-x mt-3';
+          toastEl.style.zIndex = 2000;
+          toastEl.innerHTML = `<div class="alert alert-success alert-dismissible fade show" role="alert">
+            Thank you, <strong>${sender}</strong>! We received your message and will be in touch soon.
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+          </div>`;
+          document.body.appendChild(toastEl);
+          setTimeout(()=> {
+            const alert = bootstrap.Alert.getInstance(toastEl.querySelector('.alert'));
+            if (alert) alert.close();
+            toastEl.remove();
+          }, 6000);
+          form.reset();
+        }
+        form.classList.add('was-validated');
+      }, false);
+    })();
+
+    // Lazy-load images
+    document.querySelectorAll('img').forEach(img=>{
+      if(!img.hasAttribute('loading')) img.setAttribute('loading','lazy');
+    });
+  </script>
+
+</body>
+</html>

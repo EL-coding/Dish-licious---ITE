@@ -1,0 +1,193 @@
+:root{
+      --red:#d32f2f;
+      --gold:#ffa000;
+      --brown:#5d4037;
+      --cream:#fff3e0;
+      --glass: rgba(255, 243, 224, 0.85);
+    }
+    html { 
+    scroll-behavior: smooth; 
+    }
+
+    body{
+    font-family: 'Poppins', system-ui, "Segoe UI", "Helvetica Neue", Arial;
+    color: #332;
+    background: linear-gradient(180deg,var(--cream) 0%, #fff 100%);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    }
+
+    /* Navbar */
+    .navbar {
+        background-color: var(--red);
+
+
+    /*
+        background: linear-gradient(90deg, rgba(211,47,47,0.95), rgba(90,20,20,0.95));
+    */ 
+        box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    .navbar .navbar-brand { 
+    color: #fff; 
+    font-weight:700; 
+    letter-spacing: 0.6px; 
+    }
+    .nav-link { 
+    color: rgba(255,255,255,0.95) !important; 
+    font-weight:600; 
+    margin:0 .25rem; 
+    }
+
+    .btn-cta{ 
+    background: var(--gold); 
+    color: var(--brown); 
+    border-radius: 999px; 
+    padding: .55rem 1rem; 
+    font-weight:700; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12); 
+    }
+    .btn-cta:hover{ 
+    transform: translateY(-2px); 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.14); 
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 70vh;
+      display:flex; 
+      align-items:center; 
+      justify-content:center; 
+      position:relative; 
+      color:#fff;
+      background-image: url(BG2.png);
+      /*
+      background-image: url('https://images.unsplash.com/photo-1604908177224-02fd17d6b0b9?q=80&w=1920&auto=format&fit=crop&ixlib=rb-4.0.3&s=8f5d3cda4d0b52caa0b5f5b58ac0f3a6');
+      */
+      background-size:cover; background-position:center;
+    }
+    .hero::after{ 
+    content:""; 
+    position:absolute; 
+    inset:0; background: linear-gradient(180deg, rgba(29,29,29,0.45), rgba(29,29,29,0.55)); 
+    }
+
+    .hero .container { 
+    position:relative; 
+    z-index:2; 
+    }
+    .hero h1{ 
+    font-size: clamp(1.4rem, 4vw, 2rem); 
+    font-weight:700; 
+    line-height:1.1; 
+    margin-bottom:.5rem; 
+    text-shadow: 0 6px 18px rgba(0,0,0,0.4); 
+    }
+
+    .hero p { 
+    font-size: clamp(.9rem,2.4vw,1.15rem); 
+    margin-bottom:1rem; color:#fffdf5; 
+    }
+
+    /* Intro cards */
+    .intro .card { 
+    border: none; 
+    background: var(--glass); 
+    padding:1rem; 
+    border-radius:12px; 
+    box-shadow: 0 6px 18px rgba(93,64,55,0.08); 
+    }
+
+    .intro .fa-stack { 
+    color: var(--red); 
+    }
+
+    /* Menu cards */
+    .menu-card .card { 
+    border-radius:12px;
+    overflow:hidden;
+    transition: transform .28s ease, box-shadow .28s ease; 
+    min-height: 100%;
+    }
+
+    .menu-card .card:hover{
+    transform: translateY(-8px); 
+    box-shadow: 0 20px 40px rgba(45,18,18,0.12);
+    }
+    .dish-img { 
+    height:160px; 
+    object-fit:cover; width:100%;
+    }
+    .price { 
+    color: var(--red); 
+    font-weight:700; 
+    }
+
+    /* Why us */
+    .why .feature { 
+    text-align:center; 
+    padding:1rem;
+    }
+    .why .feature .fa-3x { 
+    color:var(--gold); 
+    margin-bottom:.5rem; 
+    }
+
+    /* Testimonials */
+    .testimonial { 
+    background: var(--cream); 
+    border-radius:12px; 
+    padding:1.25rem; 
+    box-shadow: 0 10px 24px rgba(0,0,0,0.06); 
+    }
+
+    /* Contact */
+    .contact { 
+    background: linear-gradient(180deg, rgba(255,240,224,1), rgba(255,243,224,1)); border-radius: 12px; padding:1rem; 
+    }
+
+    /* Footer */
+    footer { 
+    background:#2b1f1f; color:#fff;
+    }
+
+    /* Utility */
+    .badge-stars { 
+    color: #ffb400; 
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 767.98px){
+    .navbar .nav-center {
+    display:none; 
+    }
+    .hero { 
+    min-height:62vh; 
+    padding:2rem 0; 
+    }
+    .dish-img { 
+    height:140px; 
+    }
+    .btn-cta { 
+    padding:.6rem .9rem; 
+    min-height:44px; 
+    }
+    }
+    @media (min-width: 768px){
+    .nav-link { 
+    padding:.5rem .65rem; 
+    }
+    .navbar .nav-center { 
+    display:flex; 
+    gap: .5rem; 
+    margin-left:auto; 
+    margin-right:auto; 
+    }
+    .hero { 
+    min-height:78vh; 
+    }
+    }
+
+    a:focus, button:focus, input:focus, textarea:focus { 
+    outline: 3px solid rgba(255,160,0,0.18); 
+    outline-offset:2px;
+    }
